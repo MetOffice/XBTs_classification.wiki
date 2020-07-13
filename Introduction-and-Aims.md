@@ -6,6 +6,9 @@ The high-level aims of the project are to understand the dataset then use this u
 
 ## Previous Work
 
+This project builds on previous work at filling in missing probe type metadata, using an heuristic algorithm based on human analysis of the dataset, as well as a machine learning approach.
+
+
 Previous non-ML approaches are described in this paper on XBT intelligent metadata correction by Palmer et al.
 
 * https://journals.ametsoc.org/doi/full/10.1175/JTECH-D-17-0129.1
