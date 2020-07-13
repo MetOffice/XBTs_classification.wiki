@@ -11,7 +11,7 @@ This section lists the main intended outcomes of the project
 * produce a library so that classification can be reproduced by rerunning the algorithms when new profiles are added to the XBT dataset.
 * Share experience on software engineering and reprodcible research in the context of Data Science and machine learning through blog posts and a paper.
 
-Project progress overview.
+## Project progress overview.
 
 This section shows the main developments in the project. The project progress has mainly been documented through Jupyter notebooks and so progress cann be followed through the analysis and code in these notebooks:
 
