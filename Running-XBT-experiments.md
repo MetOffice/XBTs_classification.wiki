@@ -6,7 +6,8 @@ See the following notebooks for examples of using the classes:
 * Experiment class: [batch_script_demo.ipynb](https://github.com/Fracappo87/XBTs_classification/blob/master/classification/batch_script_demo.ipynb)
 
 ## Command-line interface
-There are three scripts for running experiments from the command line:
+There are several scripts for running experiments and other tasks from the command line:
+* `wod_extract_years` - This is the script for preprocessing data from the World Ocean Database, ready for use by the machine learning scripts.
 * `run_single_experiment` - This is primarily for development purposes, it runs training, inference and evaluation with a single train/test split. The script save the classification output, trained classifier and metric results.
 * `run_cvhpt_experiment` - This runs an experiment with cross validation and hyper parameter tuning. The script save the classification output, trained classifiers for each split and metric results.
 * `run_inference` - This script does no training but loads in saved classifiers, runs inference and saves the results.
@@ -15,6 +16,7 @@ Each of these take three arguments:
 * `--json-experiment` - The path to a JSON file with the experiment specifications. The main experiments are defined a [repo folder](https://github.com/Fracappo87/XBTs_classification/tree/master/examples).
 * `--input-path` - The path to XBT input data folder, where the input data is stored as a series of CSV files.
 * `--output-path` - The path where the experiment output will be written. A subfolder of this path will be created based on the experiment name in the JSON file.
+* `--preproc-path` - The path to where raw input files are found, that will be used as input to preprocessing to produce per year files. If this is defined preprocessing will be run first. This is a fairly costly process, so you may want to consider rather using the separate preprocessing script for the data source and running that once to produce and save the CSV files that are the input to the ML scripts.
 
 ## SPICE
 For running scripts on spice in batch mode, there in a helper script [launch_spice_experiment](https://github.com/Fracappo87/XBTs_classification/blob/master/slurm/launch_spice_experiment)
