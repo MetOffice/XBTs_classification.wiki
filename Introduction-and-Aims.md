@@ -12,11 +12,11 @@ This project builds on previous work at filling in missing probe type metadata, 
 Previous non-ML approaches are described in this paper on XBT intelligent metadata correction by Palmer et al.
 
 * https://journals.ametsoc.org/doi/full/10.1175/JTECH-D-17-0129.1
-* Reproduction of work - https://github.com/Fracappo87/XBTs_classification/blob/master/classification/imeta_demo.ipynb
+* Reproduction of work - https://github.com/MetOffice/XBTs_classification/blob/master/classification/imeta_demo.ipynb
 
 Using Neural Networks to Correct Historical Climate Observations - Thomas P. Leahy, Francesco Llopis, Matthew Palmer, Niall Robinson
 * https://journals.ametsoc.org/doi/pdf/10.1175/JTECH-D-18-0012.1
-* Reproduction of work - https://github.com/Fracappo87/XBTs_classification/blob/master/classification/first_ml_paper.ipynb
+* Reproduction of work - https://github.com/MetOffice/XBTs_classification/blob/master/classification/first_ml_paper.ipynb
 
 ## Data
 
