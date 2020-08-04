@@ -27,4 +27,4 @@ cd $XBT_REPO_ROOT
 jupyter lab
 ```
 
-There are wrapper scripts for submitting command line jobs to spice discussed on the [Running XBT wiki page](https://github.com/Fracappo87/XBTs_classification/wiki/Running-XBT-experiments)
+There are wrapper scripts for submitting command line jobs to spice discussed on the [Running XBT wiki page](https://github.com/MetOffice/XBTs_classification/wiki/Running-XBT-experiments)
