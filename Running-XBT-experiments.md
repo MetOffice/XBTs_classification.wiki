@@ -1,9 +1,9 @@
 ## Python API
-The 2 key classes in the XBT code bases are the `XbtDataset` class in [xbt_dataset.py](https://github.com/Fracappo87/XBTs_classification/blob/master/dataexploration/xbt_dataset.py) and `ClassificationExperiment` in [experiment.py](https://github.com/Fracappo87/XBTs_classification/blob/master/classification/experiment.py).
+The 2 key classes in the XBT code bases are the `XbtDataset` class in [xbt_dataset.py](https://github.com/MetOffice/XBTs_classification/blob/master/dataexploration/xbt_dataset.py) and `ClassificationExperiment` in [experiment.py](https://github.com/MetOffice/XBTs_classification/blob/master/classification/experiment.py).
 
 See the following notebooks for examples of using the classes:
-* Dataset class: [imeta_ml_tree.ipynb](https://github.com/Fracappo87/XBTs_classification/blob/master/classification/imeta_ml_tree.ipynb)
-* Experiment class: [batch_script_demo.ipynb](https://github.com/Fracappo87/XBTs_classification/blob/master/classification/batch_script_demo.ipynb)
+* Dataset class: [imeta_ml_tree.ipynb](https://github.com/MetOffice/XBTs_classification/blob/master/classification/imeta_ml_tree.ipynb)
+* Experiment class: [batch_script_demo.ipynb](https://github.com/MetOffice/XBTs_classification/blob/master/classification/batch_script_demo.ipynb)
 
 ## Command-line interface
 There are several scripts for running experiments and other tasks from the command line:
@@ -19,7 +19,7 @@ Each of these take three arguments:
 * `--preproc-path` - The path to where raw input files are found, that will be used as input to preprocessing to produce per year files. If this is defined preprocessing will be run first. This is a fairly costly process, so you may want to consider rather using the separate preprocessing script for the data source and running that once to produce and save the CSV files that are the input to the ML scripts.
 
 ## SPICE
-For running scripts on spice in batch mode, there in a helper script [launch_spice_experiment](https://github.com/Fracappo87/XBTs_classification/blob/master/slurm/launch_spice_experiment)
+For running scripts on spice in batch mode, there in a helper script [launch_spice_experiment](https://github.com/MetOffice/XBTs_classification/blob/master/slurm/launch_spice_experiment)
 
 The following arguments should be supplied as positional arguments in the following order:
 * `XBT_EXEC` - the script to run (based on the scripts defined above).
