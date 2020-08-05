@@ -16,7 +16,7 @@ Each of these take three arguments:
 * `--json-experiment` - The path to a JSON file with the experiment specifications. The main experiments are defined a [repo folder](https://github.com/Fracappo87/XBTs_classification/tree/master/examples).
 * `--input-path` - The path to XBT input data folder, where the input data is stored as a series of CSV files.
 * `--output-path` - The path where the experiment output will be written. A subfolder of this path will be created based on the experiment name in the JSON file.
-* `--preproc-path` - The path to where raw input files are found, that will be used as input to preprocessing to produce per year files. If this is defined preprocessing will be run first. This is a fairly costly process, so you may want to consider rather using the separate preprocessing script for the data source and running that once to produce and save the CSV files that are the input to the ML scripts.
+* `--preproc-path` - (OPTIONAL) The path to where raw input files are found, that will be used as input to preprocessing to produce per year files. If this is defined preprocessing will be run first. This is a fairly costly process, so you may want to consider rather using the separate preprocessing script for the data source and running that once to produce and save the CSV files that are the input to the ML scripts.
 
 ## SPICE
 For running scripts on spice in batch mode, there in a helper script [launch_spice_experiment](https://github.com/MetOffice/XBTs_classification/blob/master/slurm/launch_spice_experiment)
