@@ -32,7 +32,13 @@ Columns:
 
 # CSV classification output format
 
-xx
+All the input columns are present in the output file. The following additional output fields are produced and written out.
+
+* `<target>_res_<classifier>_split<split_num>` - Predicted value for target feature `target` produced by the machine learning algorithm `classifier`.
+* `imeta_applied_<target>_res_<classifier>_split<split_num>` -  quality flag for the output field `<target>_res_<classifier>_split<split_num>`. The values are as follows:
+  * 0 - Known value - this value for this profile comes from the input
+  * 1 - Machine learning prediction - the value for this profile was produced by a machine learning algorithm
+  * 2 - intelligent metadata - this profile has no known label and the machine learning algorithm was unable to predict a value, so the intelligent metadata algorithm has been used instead.
 
 # CSV metrics format
 
