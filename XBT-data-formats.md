@@ -1,12 +1,12 @@
 # WOD data
 
-This data comes from the [World Ocean Database](https://www.nodc.noaa.gov/OC5/WOD/pr_wod.html). Only the XBT measurements are used in this work, among [these measurment types](https://www.nodc.noaa.gov/OC5/WOD/CODES/WOD_Datasets.html).
+This data comes from the [World Ocean Database](https://www.nodc.noaa.gov/OC5/WOD/pr_wod.html). Only the XBT measurements are used in this work, among [these measurment types](https://www.nodc.noaa.gov/OC5/WOD/CODES/WOD_Datasets.html). The XBT profiles are are downloaded from the WOD in netCDF4 format.
 
-Information of the WOD data:
-https://www.nodc.noaa.gov/OC5/WOD/wod_codes.html
-
+The data used as input for the XBT machine learning scripts is stored as CSV files for easy access and loading in pandas. The netCDF files from the WOD are preprocessed to extract the data needed, reformatted for ease of use and stored in CSV files organised per year. Some of the variables are renamed. The intermediate CSV files are used as input for the XBT machine learning scripts, which make it easier to access and load the dataset in pandas and prepare for ML algorithms.
 
 # CSV input format
+
+After preprocessing the netcdf files from WOD, the dataset contained in the CSV files has the following variables:
 
 Columns:
 * `country` - The country of origin of the ship making the measurements ([country list](https://www.nodc.noaa.gov/OC5/WOD/CODES/country_list.html))
@@ -20,32 +20,15 @@ Columns:
 * `platform` - The platform where the measurement was taken. For XBT, this will be a ship. ([platforms list](https://www.nodc.noaa.gov/OC5/WOD/CODES/s_3_platform.html))
 * `cruise_number` - The ID of the cruise where the measurement was taken ([cruises list](https://www.nodc.noaa.gov/OC5/WOD/CODES/allcruises.html))
 * `instrument` - The model and manufacturer of the XBT instrument used to make the measurement. ([instruments list](https://www.nodc.noaa.gov/OC5/WOD/CODES/v_5_instrument.html) - This includes not just XBT measurements.)
-* `model` - 
-* `manufacturer` - 
-* `temperature_profile` - 
-* `temperature_quality_flag` - 
-* `depth_profile` - 
-* `max_depth` - 
-* `depth_quality_flag` - 
-* `imeta_applied` - 
-* `id` - 
-* date
-* year
-* month
-* day
-* institute
-* platform
-* cruise_number
-* instrument
-* model
-* manufacturer
-* temperature_profile
-* temperature_quality_flag
-* depth_profile
-* max_depth
-* depth_quality_flag
-* imeta_applied
-* id
+* `model` - The model of the XBT instrument used to make the measurement. (derived from `instrument`)
+* `manufacturer` - The manufacturer of the XBT instrument used to make the measurement. (derived from `instrument`)
+* `temperature_profile` - A list containing the measured temperatures. (list of floats)
+* `temperature_quality_flag` - A list containing a quality flag for each value in the temperature profile. (list of floats)
+* `depth_profile` - A list containing the measured depths. (list of floats)
+* `max_depth` - The maximum value of depth in the corresponding depth profile (float)
+* `depth_quality_flag` - A list containing a quality flag for each value in the depth profile. (list of floats)
+* `imeta_applied` - A flag which is 1 if the intelligent metadata algorithm has already been applied.
+* `id` - The unique ID for the measured profile.
 
 # CSV classification output format
 
