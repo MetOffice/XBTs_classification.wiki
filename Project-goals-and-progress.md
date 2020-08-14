@@ -13,7 +13,10 @@ This section lists the main intended outcomes of the project
 
 ## Project progress overview.
 
-This section shows the main developments in the project. The project progress has mainly been documented through Jupyter notebooks and so progress cann be followed through the analysis and code in these notebooks:
+General development progress can be monitored through the issues in each milestone:
+https://github.com/MetOffice/XBTs_classification/milestones
+
+This section provides a easier to follow narrative the main developments in the project through the code, results and analysis presented in these Jupyter notebooks (which should be viewed in order):
 
 * Data Exploration https://github.com/MetOffice/XBTs_classification/blob/master/dataexploration/xbt_data_exploration.ipynb
 * iMeta reproduction - https://github.com/MetOffice/XBTs_classification/blob/master/classification/imeta_demo.ipynb
