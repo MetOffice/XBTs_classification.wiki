@@ -24,7 +24,9 @@ This section shows the main developments in the project. The project progress ha
   * features: lat/lon instead of country https://github.com/MetOffice/XBTs_classification/blob/master/classification/imeta_ml_tree_LatLon.ipynb
   * random forest https://github.com/MetOffice/XBTs_classification/blob/master/classification/imeta_ml_randomForest_countryLatLon.ipynb
   * nearest neighbour https://github.com/MetOffice/XBTs_classification/blob/master/classification/imeta_ml_nearest_neighbour.ipynb
+* comparing results for diffrent classifier/input combinations https://github.com/MetOffice/XBTs_classification/blob/master/classification/xbt_classification_results.ipynb
 
+## Underlying code
 There are also some underlying modules which further describe what has been done
 * dataset module - https://github.com/MetOffice/XBTs_classification/blob/master/dataexploration/xbt_dataset.py
 * scripts for command line interface to run experiments: https://github.com/MetOffice/XBTs_classification/blob/master/classification/classification.py
