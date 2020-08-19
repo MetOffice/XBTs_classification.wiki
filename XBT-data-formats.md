@@ -40,6 +40,8 @@ All the input columns are present in the output file. The following additional o
   * 1 - Machine learning prediction - the value for this profile was produced by a machine learning algorithm
   * 2 - intelligent metadata - this profile has no known label and the machine learning algorithm was unable to predict a value, so the intelligent metadata algorithm has been used instead.
 
+Classification outputs can be output with all profiles in a single CSV file, or they can be split into one file per year or one file per month. See the [wiki page on running experiments](https://github.com/MetOffice/XBTs_classification/wiki/Running-XBT-experiments) for more details.
+
 # CSV metrics format
 xx
 
