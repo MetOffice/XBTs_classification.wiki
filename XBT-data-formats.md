@@ -32,6 +32,20 @@ Columns:
 
 # CSV classification output format
 
+Classifications (and all outputs) are written to the experiment output directory, defined by the command-line option `--output-path`. Classification outputs can be output with all profiles in a single CSV file, or they can be split into one file per year or one file per month. See the [wiki page on running experiments](https://github.com/MetOffice/XBTs_classification/wiki/Running-XBT-experiments) for more details.
+
+The classification output file name uses the template `xbt_classifications_{exp_name}_{datestamp}_{subset}.csv`, where:
+* `exp_name` is a combination of classifier and a label for the input features e.g. `decisionTree_country`
+* `datestamp` is the time and date when the experiment *started* in the format `YYYYDDMM_HHMM` e.g. `20200819_1642`
+* `subset` refers to which part of the output is in this file. 
+  * If writing to a single file, this will be `all`.
+  * If writing each year to a separate file, this will be the year e.g. `1974`.
+  * If writing each month to a separate file, this will be the year and month e.g. `197403` for March 1974.
+
+
+
+
+
 All the input columns are present in the output file. The following additional output fields are produced and written out.
 
 * `<target>_res_<classifier>_split<split_num>` - e.g. `instrument_res_decisionTree_split_2` Predicted value for target feature `target` produced by the machine learning algorithm `classifier`.
@@ -40,14 +54,20 @@ All the input columns are present in the output file. The following additional o
   * 1 - Machine learning prediction - the value for this profile was produced by a machine learning algorithm
   * 2 - intelligent metadata - this profile has no known label and the machine learning algorithm was unable to predict a value, so the intelligent metadata algorithm has been used instead.
 
-Classification outputs can be output with all profiles in a single CSV file, or they can be split into one file per year or one file per month. See the [wiki page on running experiments](https://github.com/MetOffice/XBTs_classification/wiki/Running-XBT-experiments) for more details.
 
 # CSV metrics format
-xx
+'xbt_metrics_{name}.csv'
 
 ## Overall scores
+xbt_score_{name}.csv
+RESULT_FNAME_TEMPLATE = 
+SCORE_FNAME_TEMPLATE = ''
+OUTPUT_FNAME_TEMPLATE = ''
+CLASSIFIER_EXPORT_FNAME_TEMPLATE = 'xbt_classifier_{exp}_{split_num}.joblib'
+
+## Classifier files
 xx
 
-## Per year metrics
+## Experiment files
 xx
 
