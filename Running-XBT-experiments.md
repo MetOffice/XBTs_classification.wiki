@@ -17,6 +17,7 @@ Each of these take three arguments:
 * `--input-path` - The path to XBT input data folder, where the input data is stored as a series of CSV files.
 * `--output-path` - The path where the experiment output will be written. A subfolder of this path will be created based on the experiment name in the JSON file.
 * `--preproc-path` - (OPTIONAL) The path to where raw input files are found, that will be used as input to preprocessing to produce per year files. If this is defined preprocessing will be run first. This is a fairly costly process, so you may want to consider rather using the separate preprocessing script for the data source and running that once to produce and save the CSV files that are the input to the ML scripts.
+* `--output-file-split` - (OPTIONAL) Specify how output classifications will be split for outputting to files. Option are either `single`, to output all profiles to one CSV file, `yearly` to split profiles by year, or `monthly` to split profiles by month
 
 ## SPICE
 For running scripts on spice in batch mode, there in a helper script [launch_spice_experiment](https://github.com/MetOffice/XBTs_classification/blob/master/slurm/launch_spice_experiment)
