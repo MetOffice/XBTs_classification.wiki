@@ -56,18 +56,26 @@ All the input columns are present in the output file. The following additional o
 
 
 # CSV metrics format
-'xbt_metrics_{name}.csv'
+The CSV metrics files have names with the following pattern:
+'xbt_metrics_{experiment_name}_{datestamp}.csv'
 
 ## Overall scores
 xbt_score_{name}.csv
-RESULT_FNAME_TEMPLATE = 
-SCORE_FNAME_TEMPLATE = ''
-OUTPUT_FNAME_TEMPLATE = ''
-CLASSIFIER_EXPORT_FNAME_TEMPLATE = 'xbt_classifier_{exp}_{split_num}.joblib'
+
 
 ## Classifier files
-xx
+`xbt_classifier_{experiment_name}_{split_num}.joblib`
 
 ## Experiment files
-xx
 
+`xbt_param_{classifier}_{input_features}.json`
+
+
+* `input_features` list of the input feature to the machine learning algorithm
+* `output_feature` the name of the target feature for the machine learning algorithm
+* `year_range` 
+* `parallel_jobs`
+* `split`
+* `experiment_name`
+* `learner`
+* `tuning`
