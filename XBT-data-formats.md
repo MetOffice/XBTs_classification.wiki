@@ -49,7 +49,9 @@ The classification output file name uses the template `xbt_classifications_{exp_
 All the input columns are present in the output file. The following additional output fields are produced and written out.
 
 * `<target>_res_<classifier>_split<split_num>` - e.g. `instrument_res_decisionTree_split_2` Predicted value for target feature `target` produced by the machine learning algorithm `classifier`.
-* `classification_quality_flag_<target>_res_<classifier>_split<split_num>` -  e.g. `classification_quality_flag_instrument_res_decisionTree_split_2` quality flag for the output field `<target>_res_<classifier>_split<split_num>`. The values are as follows:
+* `<target>_res_<classifier>_split<split_num>_code` - based on the variable with the same name without the `_code` suffix, this translates that variable using the WOD encoding scheme for the target variable, if one exists. If there is no WOD code table for the target variable, this will not be produced.
+* `classification_quality_flag_<target>_res_<classifier>_split<split_num>` -  e.g. `classification_quality_flag_instrument_res_decisionTree_split_2` 
+quality flag for the output field `<target>_res_<classifier>_split<split_num>`. The values are as follows:
   * 0 - Known value - this value for this profile comes from the input
   * 1 - Machine learning prediction - the value for this profile was produced by a machine learning algorithm
   * 2 - intelligent metadata - this profile has no known label and the machine learning algorithm was unable to predict a value, so the intelligent metadata algorithm has been used instead.
