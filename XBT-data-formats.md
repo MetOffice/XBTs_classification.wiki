@@ -92,7 +92,7 @@ The columns include:
 * `f1_all` The f1 score for this subset.
 * `support_all` The number of profiles for this subset.
 
-## Classifier files
+## Classifier state files
 
 These files save the memory state of the estimator object after training, using the `joblib` python library. The objects  are saved using `joblib.dump` function to a file in the experiment output directory following the template `xbt_classifier_{experiment_name}_{split_num}.joblib`.
 
@@ -100,15 +100,18 @@ These files are then used by the `run_inference` script, using the `joblib.load`
 
 ## Experiment files
 
-`xbt_param_{classifier}_{input_features}.json`
-
+The experiment files define most of the parameters for an experiment, except for the file paths on disk. They are specified in a JSON file. There is no fixed template for these files, but those provided in the repository follow this template: `xbt_param_{classifier}_{input_features}.json`.
 
 * `input_features` list of the input feature to the machine learning algorithm
 * `output_feature` the name of the target feature for the machine learning algorithm
 * `year_range` *optional* A tuple containing the start and end year of the data. If this is ommitted the year range is derived from the data.
 * `parallel_jobs` - *optional* Number of jobs to run for the parts of the processing that can be done in parallel
-* `preproc`
-* `split`
-* `experiment_name`
-* `learner`
-* `tuning`
+* `preproc` *optional* Dictionary for preprocessing, if this needs to be run. Should include a `prefix` and `suffix` should be in the dictionary.
+* `split` Options relating to how to split the data for cross-validation into train and test sets.
+* `experiment_name` A string used to describe the experiment in file paths and logs.
+* `learner` - Dictionary describing the details of the classifier algorithm to be used in the experiment.
+* `tuning` - The details of the hyperparameter tuning, if running a hyperparameter tuning experiment.
+
+Once the experiment has run, an output JSON file is produced, that is mostly a copy of the input with a few extra parameters. This experiment file should be used with the `run_inference` script, to produce new classification with the previously trained classifiers. The features added when running the experiment include:
+* `classifier_fnames` This is a list of the classifier state files saved after training. These files are assumed to be in the same directory as the JSON experiment file.
+
