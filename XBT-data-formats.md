@@ -81,8 +81,16 @@ example columns:
 * `precision_test_4_XBT: AXBT (TSK - TSURUMI SEIKI Co.)`
 
 ## Overall scores
-xbt_score_{name}.csv
 
+A summary of the metrics for the labelled dataset are written to a score file with filename following the pattern `xbt_score_{experiment_name}_cv_{datestamp}.csv`, for example `xbt_score_decisionTree_countryLatLon_cv_20200814_1104.csv`.
+
+The columns include:
+* `name` The name of the subset, including subset and split number
+* `subset` The data subset, either train, test or unseen
+* `precision_all` The precision score for this subset.
+* `recall_all` The recall score for this subset.
+* `f1_all` The f1 score for this subset.
+* `support_all` The number of profiles for this subset.
 
 ## Classifier files
 
