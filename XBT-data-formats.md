@@ -1,6 +1,15 @@
-# WOD data
+# Data Source
 
-This data comes from the [World Ocean Database](https://www.nodc.noaa.gov/OC5/WOD/pr_wod.html). Only the XBT measurements are used in this work, among [these measurment types](https://www.nodc.noaa.gov/OC5/WOD/CODES/WOD_Datasets.html). The XBT profiles are are downloaded from the WOD in netCDF4 format.
+The source of the data is from the [World Ocean Database](https://www.nodc.noaa.gov/OC5/WOD/pr_wod.html) (WOD) [International Quality-controlled Ocean Database](http://www.iquod.org/  ) (IQuOD)
+This data comes from the . Only the XBT measurements are used in this work, among [these measurment types](https://www.nodc.noaa.gov/OC5/WOD/CODES/WOD_Datasets.html). The XBT profiles are are downloaded from the WOD in netCDF4 format.
+
+* https://data.nodc.noaa.gov/woa/WOD/DOC/wodreadme.pdf
+* The data can be downloaded through this website:
+  * https://www.nodc.noaa.gov/OC5/WOD/pr_wod.html
+
+
+The classifications produced by this project will be used for bias corrections that will feed into the EN4 ocean temperature dataset:
+* EN4: https://www.metoffice.gov.uk/hadobs/en4/ 
 
 The data used as input for the XBT machine learning scripts is stored as CSV files for easy access and loading in pandas. The netCDF files from the WOD are preprocessed to extract the data needed, reformatted for ease of use and stored in CSV files organised per year. Some of the variables are renamed. The intermediate CSV files are used as input for the XBT machine learning scripts, which make it easier to access and load the dataset in pandas and prepare for ML algorithms.
 
