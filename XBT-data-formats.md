@@ -68,7 +68,17 @@ quality flag for the output field `<target>_res_<classifier>_split<split_num>`. 
 
 # CSV metrics format
 The CSV metrics files have names with the following pattern:
-'xbt_metrics_{experiment_name}_{datestamp}.csv'
+`xbt_metrics_{experiment_name}_{datestamp}.csv`
+
+The table results has one row for each year in the datasets, with each column a different metrics and subset. Column names follow this template `<metric>_<subset>_<split>_<instrument>` , where:
+* `<metrics>` - the accuracy metric, including recall, precision, f1, support.
+* `<subset>` - The subset of the data, either train, test or unseen.
+* `<split>`- The number of the split for results from cross-validation.
+* `<instrument>` - This is either a specific instrument, which means that this value was calculated for profiles with this label. `all` means it is the value for `<metric>` calculated for all instruments for the `<subset>` and `<split>.`
+
+example columns:
+* `recall_train_4_all`
+* `precision_test_4_XBT: AXBT (TSK - TSURUMI SEIKI Co.)`
 
 ## Overall scores
 xbt_score_{name}.csv
@@ -84,8 +94,9 @@ xbt_score_{name}.csv
 
 * `input_features` list of the input feature to the machine learning algorithm
 * `output_feature` the name of the target feature for the machine learning algorithm
-* `year_range` 
-* `parallel_jobs`
+* `year_range` *optional* A tuple containing the start and end year of the data. If this is ommitted the year range is derived from the data.
+* `parallel_jobs` - *optional* Number of jobs to run for the parts of the processing that can be done in parallel
+* `preproc`
 * `split`
 * `experiment_name`
 * `learner`
