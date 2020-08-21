@@ -85,7 +85,10 @@ xbt_score_{name}.csv
 
 
 ## Classifier files
-`xbt_classifier_{experiment_name}_{split_num}.joblib`
+
+These files save the memory state of the estimator object after training, using the `joblib` python library. The objects  are saved using `joblib.dump` function to a file in the experiment output directory following the template `xbt_classifier_{experiment_name}_{split_num}.joblib`.
+
+These files are then used by the `run_inference` script, using the `joblib.load` function. The trained classifier(s) are load and used to generate new predictions consistent  with those previously generated with the same classifier.
 
 ## Experiment files
 
