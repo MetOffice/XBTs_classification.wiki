@@ -20,10 +20,4 @@ Using Neural Networks to Correct Historical Climate Observations - Thomas P. Lea
 
 ## Data
 
-The source of the data is from the World Ocean Database (WOD) International Quality-controlled Ocean Database (IQuOD)
-* http://www.iquod.org/  
-* https://data.nodc.noaa.gov/woa/WOD/DOC/wodreadme.pdf
-* The data can be downloaded through this website:
-  * https://www.nodc.noaa.gov/OC5/WOD/pr_wod.html
-* The classifications produced by this project will be used for bias corrections that will feed into the EN4 ocean temperature dataset:
-  * EN4: https://www.metoffice.gov.uk/hadobs/en4/ 
+The data for this project is freely available from the World Ocean Database. Please see the data formats [wiki page for more details](https://github.com/MetOffice/XBTs_classification/wiki/XBT-data-formats)
