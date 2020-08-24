@@ -32,11 +32,12 @@ This section provides a easier to follow narrative the main developments in the 
   * [random forest](../blob/master/classification/imeta_ml_randomForest_countryLatLon.ipynb)
   * [nearest neighbour](../blob/master/classification/imeta_ml_nearest_neighbour.ipynb)
   * other algorithms were tried for completeness (e.g. logistic regression), but did not produce msignificant results, and so have not been included in the main project narrative, but are available to be examined in the [classification folder](../tree/master/classification). 
-* [comparing results for diffrent classifier/input combinations }(../blob/master/classification/xbt_classification_results.ipynb)
-* [demomstrating use of the experiment class](../blob/master/classification/batch_script_demo.ipynb)
+* [comparing results for different classifier/input combinations }(../blob/master/classification/xbt_classification_results.ipynb)
+
 
 ## Underlying code
 There are also some underlying modules which further describe what has been done
-* dataset module - https://github.com/MetOffice/XBTs_classification/blob/master/dataexploration/xbt_dataset.py
-* scripts for command line interface to run experiments: https://github.com/MetOffice/XBTs_classification/blob/master/classification/classification.py
-* experiment framework - https://github.com/MetOffice/XBTs_classification/blob/master/classification/experiment.py
+* [dataset module](../blob/master/dataexploration/xbt_dataset.py)
+* [scripts for command line interface to run experiments](..//blob/master/classification/classification.py)
+* [experiment framework](../blob/master/classification/experiment.py)
+  * [notebook demonstrating use of the experiment class](../blob/master/classification/batch_script_demo.ipynb)
