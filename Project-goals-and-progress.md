@@ -21,7 +21,6 @@ This section provides a easier to follow narrative the main developments in the 
 * [iMeta reproduction](../blob/master/classification/imeta_demo.ipynb)
 * [Previous ML work reproduction](../blob/master/classification/first_ml_paper.ipynb)
 * [extending iMeta - Decision Trees](../blob/master/classification/imeta_ml_tree.ipynb)
-* [cross validation / hyperparameter tuning](../blob/master/classification/imeta_ml_tree_cross_validate.ipynb)
 * alternative input feature sets
   * [lat/lon instead of country](https://github.com/MetOffice/XBTs_classification/blob/master/classification/imeta_ml_tree_LatLon.ipynb)
   * [max depth and year only](../blob/master/classification/imeta_ml_tree_depthYear.ipynb)
@@ -31,6 +30,9 @@ This section provides a easier to follow narrative the main developments in the 
   * [random forest](../blob/master/classification/imeta_ml_randomForest_countryLatLon.ipynb)
   * [nearest neighbour](../blob/master/classification/imeta_ml_nearest_neighbour.ipynb)
   * other algorithms were tried for completeness (e.g. logistic regression), but did not produce msignificant results, and so have not been included in the main project narrative, but are available to be examined in the [classification folder](../tree/master/classification). 
+evaluating results:
+* [cross-validation](../blob/master/classification/imeta_ml_tree_cross_validate.ipynb)
+* [hyperparameter tuning](../blob/master/classification/imeta_ml_tree_cvhpt.ipynb)
 * [comparing results for different classifier/input combinations](../blob/master/classification/xbt_classification_results.ipynb)
 
 
