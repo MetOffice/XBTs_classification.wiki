@@ -25,7 +25,7 @@ This section provides a easier to follow narrative the main developments in the 
 * cross validation / hyperparameter tuning https://github.com/MetOffice/XBTs_classification/blob/master/classification/imeta_ml_tree_cross_validate.ipynb
 * alternative input feature sets
   * lat/lon instead of country https://github.com/MetOffice/XBTs_classification/blob/master/classification/imeta_ml_tree_LatLon.ipynb
-  * [max depth and year only](blob/master/classification/imeta_ml_tree_LatLon.ipynb)
+  * [max depth and year only](../blob/master/classification/imeta_ml_tree_LatLon.ipynb)
   * country and lat/lon, as well as max depth and year
 * alternative algorithms
   * MLP https://github.com/MetOffice/XBTs_classification/blob/master/classification/first_ml_paper.ipynb (same as previously listed under extending previous work)
