@@ -31,7 +31,7 @@ This section provides a easier to follow narrative the main developments in the 
   * [random forest](../blob/master/classification/imeta_ml_randomForest_countryLatLon.ipynb)
   * [nearest neighbour](../blob/master/classification/imeta_ml_nearest_neighbour.ipynb)
   * other algorithms were tried for completeness (e.g. logistic regression), but did not produce msignificant results, and so have not been included in the main project narrative, but are available to be examined in the [classification folder](../tree/master/classification). 
-* [comparing results for different classifier/input combinations }(../blob/master/classification/xbt_classification_results.ipynb)
+* [comparing results for different classifier/input combinations](../blob/master/classification/xbt_classification_results.ipynb)
 
 
 ## Underlying code
