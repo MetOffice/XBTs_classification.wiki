@@ -18,20 +18,22 @@ https://github.com/MetOffice/XBTs_classification/milestones
 
 This section provides a easier to follow narrative the main developments in the project through the code, results and analysis presented in these Jupyter notebooks (which should be viewed in order):
 
-* Data Exploration https://github.com/MetOffice/XBTs_classification/blob/master/dataexploration/xbt_data_exploration.ipynb
-* iMeta reproduction - https://github.com/MetOffice/XBTs_classification/blob/master/classification/imeta_demo.ipynb
-* Previous ML work reproduction https://github.com/MetOffice/XBTs_classification/blob/master/classification/first_ml_paper.ipynb
-* extending iMeta - Decision Trees https://github.com/MetOffice/XBTs_classification/blob/master/classification/imeta_ml_tree.ipynb
-* cross validation / hyperparameter tuning https://github.com/MetOffice/XBTs_classification/blob/master/classification/imeta_ml_tree_cross_validate.ipynb
+* [Data Exploration](../blob/master/dataexploration/xbt_data_exploration.ipynb)
+* [iMeta reproduction](../blob/master/classification/imeta_demo.ipynb)
+* [Previous ML work reproduction](../blob/master/classification/first_ml_paper.ipynb)
+* [extending iMeta - Decision Trees](../blob/master/classification/imeta_ml_tree.ipynb)
+* [cross validation / hyperparameter tuning](../blob/master/classification/imeta_ml_tree_cross_validate.ipynb)
 * alternative input feature sets
-  * lat/lon instead of country https://github.com/MetOffice/XBTs_classification/blob/master/classification/imeta_ml_tree_LatLon.ipynb
-  * [max depth and year only](../blob/master/classification/imeta_ml_tree_LatLon.ipynb)
-  * country and lat/lon, as well as max depth and year
+  * [lat/lon instead of country](https://github.com/MetOffice/XBTs_classification/blob/master/classification/imeta_ml_tree_LatLon.ipynb)
+  * [max depth and year only](../blob/master/classification/imeta_ml_tree_depthYear.ipynb)
+  * [country and lat/lon, as well as max depth and year}(../blob/master/classification/imeta_ml_tree_countryAndLatLon.ipynb)
 * alternative algorithms
-  * MLP https://github.com/MetOffice/XBTs_classification/blob/master/classification/first_ml_paper.ipynb (same as previously listed under extending previous work)
-  * random forest https://github.com/MetOffice/XBTs_classification/blob/master/classification/imeta_ml_randomForest_countryLatLon.ipynb
-  * nearest neighbour https://github.com/MetOffice/XBTs_classification/blob/master/classification/imeta_ml_nearest_neighbour.ipynb
-* comparing results for diffrent classifier/input combinations https://github.com/MetOffice/XBTs_classification/blob/master/classification/xbt_classification_results.ipynb
+  * [Neural Network (MLP)](../blob/master/classification/first_ml_paper.ipynb) (same as previously listed under extending previous work)
+  * [random forest](../blob/master/classification/imeta_ml_randomForest_countryLatLon.ipynb)
+  * [nearest neighbour](../blob/master/classification/imeta_ml_nearest_neighbour.ipynb)
+  * other algorithms were tried for completeness (e.g. logistic regression), but did not produce msignificant results, and so have not been included in the main project narrative, but are available to be examined in the [classification folder](../tree/master/classification). 
+* [comparing results for diffrent classifier/input combinations }(../blob/master/classification/xbt_classification_results.ipynb)
+* [demomstrating use of the experiment class](../blob/master/classification/batch_script_demo.ipynb)
 
 ## Underlying code
 There are also some underlying modules which further describe what has been done
