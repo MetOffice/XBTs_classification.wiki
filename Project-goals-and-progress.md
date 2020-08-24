@@ -23,8 +23,12 @@ This section provides a easier to follow narrative the main developments in the 
 * Previous ML work reproduction https://github.com/MetOffice/XBTs_classification/blob/master/classification/first_ml_paper.ipynb
 * extending iMeta - Decision Trees https://github.com/MetOffice/XBTs_classification/blob/master/classification/imeta_ml_tree.ipynb
 * cross validation / hyperparameter tuning https://github.com/MetOffice/XBTs_classification/blob/master/classification/imeta_ml_tree_cross_validate.ipynb
-* additional variations
-  * features: lat/lon instead of country https://github.com/MetOffice/XBTs_classification/blob/master/classification/imeta_ml_tree_LatLon.ipynb
+* alternative input feature sets
+  * lat/lon instead of country https://github.com/MetOffice/XBTs_classification/blob/master/classification/imeta_ml_tree_LatLon.ipynb
+  * [max depth and year only](blob/master/classification/imeta_ml_tree_LatLon.ipynb)
+  * country and lat/lon, as well as max depth and year
+* alternative algorithms
+  * MLP https://github.com/MetOffice/XBTs_classification/blob/master/classification/first_ml_paper.ipynb (same as previously listed under extending previous work)
   * random forest https://github.com/MetOffice/XBTs_classification/blob/master/classification/imeta_ml_randomForest_countryLatLon.ipynb
   * nearest neighbour https://github.com/MetOffice/XBTs_classification/blob/master/classification/imeta_ml_nearest_neighbour.ipynb
 * comparing results for diffrent classifier/input combinations https://github.com/MetOffice/XBTs_classification/blob/master/classification/xbt_classification_results.ipynb
