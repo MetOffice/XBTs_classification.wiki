@@ -13,8 +13,7 @@ This section lists the main intended outcomes of the project
 
 ## Project progress overview.
 
-General development progress can be monitored through the issues in each milestone:
-https://github.com/MetOffice/XBTs_classification/milestones
+General development progress can be monitored through the issues in each milestone in the [list of milestones](../milestones).
 
 This section provides a easier to follow narrative the main developments in the project through the code, results and analysis presented in these Jupyter notebooks (which should be viewed in order):
 
