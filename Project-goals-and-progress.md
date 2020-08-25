@@ -24,7 +24,7 @@ This section provides a easier to follow narrative the main developments in the 
 * alternative input feature sets
   * [lat/lon instead of country](https://github.com/MetOffice/XBTs_classification/blob/master/classification/imeta_ml_tree_LatLon.ipynb)
   * [max depth and year only](../blob/master/classification/imeta_ml_tree_depthYear.ipynb)
-  * [country and lat/lon, as well as max depth and year}(../blob/master/classification/imeta_ml_tree_countryAndLatLon.ipynb)
+  * [country and lat/lon, as well as max depth and year](../blob/master/classification/imeta_ml_tree_countryAndLatLon.ipynb)
 * alternative algorithms
   * [Neural Network (MLP)](../blob/master/classification/first_ml_paper.ipynb) (same as previously listed under extending previous work)
   * [random forest](../blob/master/classification/imeta_ml_randomForest_countryLatLon.ipynb)
