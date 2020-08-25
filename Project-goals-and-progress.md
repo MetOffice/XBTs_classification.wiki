@@ -18,8 +18,9 @@ General development progress can be monitored through the issues in each milesto
 This section provides a easier to follow narrative the main developments in the project through the code, results and analysis presented in these Jupyter notebooks (which should be viewed in order):
 
 * [Data Exploration](../blob/master/dataexploration/xbt_data_exploration.ipynb)
-* [iMeta reproduction](../blob/master/classification/imeta_demo.ipynb)
-* [Previous ML work reproduction](../blob/master/classification/first_ml_paper.ipynb)
+* Reproducing previous work
+  * [iMeta reproduction](../blob/master/classification/imeta_demo.ipynb)
+  * [Previous ML work reproduction](../blob/master/classification/first_ml_paper.ipynb)
 * [extending iMeta - Decision Trees](../blob/master/classification/imeta_ml_tree.ipynb)
 * alternative input feature sets
   * [lat/lon instead of country](https://github.com/MetOffice/XBTs_classification/blob/master/classification/imeta_ml_tree_LatLon.ipynb)
@@ -29,7 +30,7 @@ This section provides a easier to follow narrative the main developments in the 
   * [Neural Network (MLP)](../blob/master/classification/first_ml_paper.ipynb) (same as previously listed under extending previous work)
   * [random forest](../blob/master/classification/imeta_ml_randomForest_countryLatLon.ipynb)
   * [nearest neighbour](../blob/master/classification/imeta_ml_nearest_neighbour.ipynb)
-  * other algorithms were tried for completeness (e.g. logistic regression), but did not produce msignificant results, and so have not been included in the main project narrative, but are available to be examined in the [classification folder](../tree/master/classification). 
+  * other algorithms were tried for completeness (e.g. logistic regression), but did not produce significant results, and so have not been included in the main project narrative, but are available to be examined in the [classification folder](../tree/master/classification). 
 * evaluating results:
   * [cross-validation](../blob/master/classification/imeta_ml_tree_cross_validate.ipynb)
   * [hyperparameter tuning](../blob/master/classification/imeta_ml_tree_cvhpt.ipynb)
