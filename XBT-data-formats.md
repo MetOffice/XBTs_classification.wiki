@@ -31,13 +31,16 @@ Columns:
 * `instrument` - The model and manufacturer of the XBT instrument used to make the measurement. ([instruments list](https://www.nodc.noaa.gov/OC5/WOD/CODES/v_5_instrument.html) - This includes not just XBT measurements.)
 * `model` - The model of the XBT instrument used to make the measurement. (derived from `instrument`)
 * `manufacturer` - The manufacturer of the XBT instrument used to make the measurement. (derived from `instrument`)
+* `max_depth` - The maximum value of depth in the corresponding depth profile (float)
+* `imeta_applied` - A flag which is 1 if the intelligent metadata algorithm has already been applied.
+* `id` - The unique ID for the measured profile.
+
+The following variables are not usually extracted from the raw WOD netCDF files by the preprocessing, but there is functionality to do so is required. They are not extracted by default because these are the actual measurement profiles, which are not needed for inferring the metadata and take up a lot of space on disk. These variables are:
 * `temperature_profile` - A list containing the measured temperatures. (list of floats)
 * `temperature_quality_flag` - A list containing a quality flag for each value in the temperature profile. (list of floats)
 * `depth_profile` - A list containing the measured depths. (list of floats)
-* `max_depth` - The maximum value of depth in the corresponding depth profile (float)
 * `depth_quality_flag` - A list containing a quality flag for each value in the depth profile. (list of floats)
-* `imeta_applied` - A flag which is 1 if the intelligent metadata algorithm has already been applied.
-* `id` - The unique ID for the measured profile.
+
 
 # CSV classification output format
 
@@ -51,11 +54,7 @@ The classification output file name uses the template `xbt_classifications_{exp_
   * If writing each year to a separate file, this will be the year e.g. `1974`.
   * If writing each month to a separate file, this will be the year and month e.g. `197403` for March 1974.
 
-
-
-
-
-All the input columns are present in the output file. The following additional output fields are produced and written out.
+All the variables that extracted during preprocessing and are present in the intermediate CSV files used as input to the machine learning scripts are also written to the classifications output file(s). The following additional output fields are produced and written out.
 
 * `<target>_res_<classifier>_split<split_num>` - e.g. `instrument_res_decisionTree_split_2` Predicted value for target feature `target` produced by the machine learning algorithm `classifier`.
 * `<target>_res_<classifier>_split<split_num>_code` - based on the variable with the same name without the `_code` suffix, this translates that variable using the WOD encoding scheme for the target variable, if one exists. If there is no WOD code table for the target variable, this will not be produced.
@@ -65,6 +64,7 @@ quality flag for the output field `<target>_res_<classifier>_split<split_num>`. 
   * 1 - Machine learning prediction - the value for this profile was produced by a machine learning algorithm
   * 2 - intelligent metadata - this profile has no known label and the machine learning algorithm was unable to predict a value, so the intelligent metadata algorithm has been used instead.
 
+(*There may some additional fields present in the classification output. These are debug fields and can be ignored for the puposes of downstream dataset production.*)
 
 # CSV metrics format
 The CSV metrics files have names with the following pattern:
