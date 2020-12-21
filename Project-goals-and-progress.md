@@ -9,7 +9,7 @@ This section lists the main intended outcomes of the project
 * evaluate which techniques work best
 * produce a classification dataset is a suitable format for feeding in to the ocean temperature dataset.
 * produce a library so that classification can be reproduced by rerunning the algorithms when new profiles are added to the XBT dataset.
-* Share experience on software engineering and reprodcible research in the context of Data Science and machine learning through blog posts and a paper.
+* Share experience on software engineering and reproducible research in the context of Data Science and machine learning through blog posts and a paper.
 
 ## Project progress overview.
 
