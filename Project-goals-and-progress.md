@@ -19,27 +19,32 @@ This section provides a easier to follow narrative the main developments in the 
 
 * [Data Exploration](../blob/master/dataexploration/xbt_data_exploration.ipynb)
 * Reproducing previous work
-  * [iMeta reproduction](../blob/master/classification/imeta_demo.ipynb)
-  * [Previous ML work reproduction](../blob/master/classification/first_ml_paper.ipynb)
-* [extending iMeta - Decision Trees](../blob/master/classification/imeta_ml_tree.ipynb)
+  * [iMeta reproduction](../blob/master/notebooks/imeta_demo.ipynb)
+  * [Previous ML work reproduction](../blob/master/notebooks/first_ml_paper.ipynb)
+* [extending iMeta - Decision Trees](../blob/master/notebooks/imeta_ml_tree.ipynb)
 * alternative input feature sets
-  * [lat/lon instead of country](https://github.com/MetOffice/XBTs_classification/blob/master/classification/imeta_ml_tree_LatLon.ipynb)
-  * [max depth and year only](../blob/master/classification/imeta_ml_tree_depthYear.ipynb)
-  * [country and lat/lon, as well as max depth and year](../blob/master/classification/imeta_ml_tree_countryAndLatLon.ipynb)
+  * [lat/lon instead of country](https://github.com/MetOffice/XBTs_classification/blob/master/notebooks/imeta_ml_tree_LatLon.ipynb)
+  * [max depth and year only](../blob/master/notebooks/imeta_ml_tree_depthYear.ipynb)
+  * [country and lat/lon, as well as max depth and year](../blob/master/notebooks/imeta_ml_tree_countryAndLatLon.ipynb)
 * alternative algorithms
-  * [Neural Network (MLP)](../blob/master/classification/first_ml_paper.ipynb) (same as previously listed under extending previous work)
-  * [random forest](../blob/master/classification/imeta_ml_randomForest_countryLatLon.ipynb)
-  * [nearest neighbour](../blob/master/classification/imeta_ml_nearest_neighbour.ipynb)
+  * [Neural Network (MLP)](../blob/master/notebooks/first_ml_paper.ipynb) (same as previously listed under extending previous work)
+  * [random forest](../blob/master/notebooks/imeta_ml_randomForest_countryLatLon.ipynb)
+  * [nearest neighbour](../blob/master/notebooks/imeta_ml_nearest_neighbour.ipynb)
   * other algorithms were tried for completeness (e.g. logistic regression), but did not produce significant results, and so have not been included in the main project narrative, but are available to be examined in the [classification folder](../tree/master/classification). 
 * evaluating results:
-  * [cross-validation](../blob/master/classification/imeta_ml_tree_cross_validate.ipynb)
-  * [hyperparameter tuning](../blob/master/classification/imeta_ml_tree_cvhpt.ipynb)
-  * [comparing results for different classifier/input combinations](../blob/master/classification/xbt_classification_results.ipynb)
+  * [cross-validation](../blob/master/notebooks/imeta_ml_tree_cross_validate.ipynb)
+  * [hyperparameter tuning](../blob/master/notebooks/imeta_ml_tree_cvhpt.ipynb)
+  * [comparing results for different classifier/input combinations](../blob/master/notebooks/xbt_classification_results.ipynb)
 
 
 ## Underlying code
 There are also some underlying modules which further describe what has been done
-* [dataset module](../blob/master/dataexploration/xbt_dataset.py)
-* [scripts for command line interface to run experiments](..//blob/master/classification/classification.py)
-* [experiment framework](../blob/master/classification/experiment.py)
-  * [notebook demonstrating use of the experiment class](../blob/master/classification/batch_script_demo.ipynb)
+* [preprocessing data](../blob/master/extract_years.py)
+* [dataset module](../blob/master/xbt/dataset.py)
+* [scripts for command line interface to run experiments](..//blob/master/xbt/classification.py)
+* [experiment framework](../blob/master/xbt/experiment.py)
+  * [notebook demonstrating use of the experiment class](../blob/master/notebooks/batch_script_demo.ipynb)
+
+## Platform specific
+* [AzureML notebook](../blob/master/notebooks/azureml/) - notebooks designed to run on AzureML and demonstrating possible ways of using the platform can be found in this directory
+* [Spice/Slurm batch processing](../blob/master/slurm/) - scripts for running batch processing on the Met Office Spice cluster (which uses the SLURM scheduler) can be found in this directory
