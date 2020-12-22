@@ -15,7 +15,7 @@ This section lists the main intended outcomes of the project
 
 General development progress can be monitored through the issues in each milestone in the [list of milestones](../milestones).
 
-This section provides a easier to follow narrative the main developments in the project through the code, results and analysis presented in these Jupyter notebooks (which should be viewed in order):
+This section provides a easier to follow narrative the main developments in the project through the code, results and analysis presented in these [Jupyter notebooks](../blob/master/notebooks) (which should be viewed in order to follow project development):
 
 * [Data Exploration](../blob/master/dataexploration/xbt_data_exploration.ipynb)
 * Reproducing previous work
@@ -35,6 +35,7 @@ This section provides a easier to follow narrative the main developments in the 
   * [cross-validation](../blob/master/notebooks/imeta_ml_tree_cross_validate.ipynb)
   * [hyperparameter tuning](../blob/master/notebooks/imeta_ml_tree_cvhpt.ipynb)
   * [comparing results for different classifier/input combinations](../blob/master/notebooks/xbt_classification_results.ipynb)
+  * [split sensitivity analysis](../blob/master/notebooks/ml_tree_split_sensitivity_analysis.ipynb) Notebook demonstrating the effect on recall on using different scikit-learn fold algorithm to split data for cross-validation.
 
 
 ## Underlying code
