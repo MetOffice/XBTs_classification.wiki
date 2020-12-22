@@ -48,7 +48,7 @@ Additional options arguments can specified as environment variable. If a value i
 For running the experiments on AzureML, you can either work through the command line locally on a compute instance, or a notebook example which submits experiment runs to a compute cluster.
 * Notebooks - these notebooks demonstrate how to use the XBT code o the azureML platform in batch:
    * [run single experiment](../blob/master/notebooks/azureml/azml_cluster_exp_demo.ipynb) Demonstrates how to set up the environment then run a single experiment (as defined by a JSON) using the AzureML API for running and managing experiments and storing output.
-   * [run all experiments](../blob/master/notebooks/azureml/azml_cluster_all_exps.ipynb) This demonstrates how all the experiment definitions can be run efficiently on an AzureML compute cluster.
+   * [run all experiments](../blob/master/notebooks/azureml/azml_cluster_run_all_exps.ipynb) This demonstrates how all the experiment definitions can be run efficiently on an AzureML compute cluster.
 * Command line scripts - these are version of the standard scripts which use AzureML specific classes:
   * [single experiment](../blob/master/bin/run_azml_experiment)
   * [cross validation experiment](../blob/master/bin/run_azml_cv_experiment)
