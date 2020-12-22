@@ -40,12 +40,14 @@ This section provides a easier to follow narrative the main developments in the 
 
 ## Underlying code
 There are also some underlying modules which further describe what has been done
-* [preprocessing data](../blob/master/extract_years.py)
-* [dataset module](../blob/master/xbt/dataset.py)
-* [scripts for command line interface to run experiments](..//blob/master/xbt/classification.py)
-* [experiment framework](../blob/master/xbt/experiment.py)
+* [preprocessing data](../blob/master/extract_years.py) Code for producing per-year CSV files from raw data from original sources e.g. WOD
+* [dataset module](../blob/master/xbt/dataset.py) Module for loading and selecting XBT data for use in classification.
+* [classification experiment framework](..//blob/master/xbt/classification.py) Module containing classes for running different sorts of classification experiments.
+* [launch experiments module](../blob/master/xbt/experiment.py) Module for launching different sorts of experiments, using classes in the classification framework, from the command line.
   * [notebook demonstrating use of the experiment class](../blob/master/notebooks/batch_script_demo.ipynb)
 
 ## Platform specific
-* [AzureML notebook](../blob/master/notebooks/azureml/) - notebooks designed to run on AzureML and demonstrating possible ways of using the platform can be found in this directory
+* AzureML - The Microsoft Azure machine learning platform:
+  * [AzureML code](../blob/master/xbt/azureml.py) all underlying code that is specific to the AzureML platform.
+  * [AzureML notebooks](../blob/master/notebooks/azureml/) - notebooks designed to run on AzureML and demonstrating possible ways of using the platform can be found in this directory
 * [Spice/Slurm batch processing](../blob/master/slurm/) - scripts for running batch processing on the Met Office Spice cluster (which uses the SLURM scheduler) can be found in this directory
