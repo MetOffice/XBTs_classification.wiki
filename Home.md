@@ -2,6 +2,7 @@
 
 * [Introduction and Aims](https://github.com/MetOffice/XBTs_classification/wiki/Introduction-and-Aims)
 * [Project goals and progress](https://github.com/MetOffice/XBTs_classification/wiki/Project-goals-and-progress)
+* [XBT Competition](https://github.com/MetOffice/XBTs_classification/wiki/XBT-competition)
 
 # Running the code
 
