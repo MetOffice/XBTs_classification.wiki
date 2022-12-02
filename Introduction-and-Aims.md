@@ -21,3 +21,8 @@ Using Neural Networks to Correct Historical Climate Observations - Thomas P. Lea
 ## Data
 
 The data for this project is freely available from the World Ocean Database. Please see the data formats [wiki page for more details](https://github.com/MetOffice/XBTs_classification/wiki/XBT-data-formats)
+
+A snapshot of preprocessed BXT data as used in the paper has been stored on [zenodo](https://zenodo.org) and can be access [here](https://doi.org/10.5281/zenodo.7390654).
+Links
+* [World Ocean Database](https://www.ncei.noaa.gov/products/world-ocean-database)
+* []
